@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+data/processed/*
+!data/processed/.gitkeep
+chroma_db/*
+!chroma_db/.gitkeep
+outputs/*
+!outputs/.gitkeep
